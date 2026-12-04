@@ -2,65 +2,49 @@
 
 ![DharmikVibes Wellness icon](assets/icon.png)
 
-DharmikVibes Wellness brings yoga and sadhana, darshan and aarti, Ayurveda and Jyotish together in spiritual wellness journeys across India: integrated journeys in Haridwar and Rishikesh, Kashi, Ujjain, Ayodhya and Kerala, residential retreats in Rishikesh, a forest retreat in Jim Corbett, experiences such as Antar Yatra in Lucknow, and group wellness sessions for families, societies and companies.
+Find spiritual journeys and retreats in India, Bhutan and Ladakh from [wellness.dharmikvibes.com](https://wellness.dharmikvibes.com): yatras, residential and Ayurveda retreats, experiences and group sessions.
 
-## Use it
+**Server:** `https://wellness.dharmikvibes.com/mcp/full` (remote, Streamable HTTP, no sign-in)
 
-Tell Claude your place, length, who is coming and your focus. Claude finds offerings that fit, opens the day-by-day plan with what is and is not included, explains care for seniors, NRIs, foreign guests and families, and lists recent wellness reading. Prices are shown only as the published labels: from-prices, indicative prices marked as indicative, and priced on enquiry where no price is published.
+## Set up
 
-Example prompts:
+In Claude, open Settings > Connectors > Add custom connector, paste the server address and add it. No account is needed.
 
-- A 5-day Ayurveda retreat in Kerala for two. What is included?
-- Yoga and Ganga aarti near Rishikesh for my parents, who are in their seventies.
-- Any wellness events coming up, and something to read about a sattvic routine?
-
-## Install
-
-In Claude Code, add the DharmikVibes marketplace and install the plugin:
+In Claude Code, add it as a plugin, which also installs three skills:
 
 ```
 /plugin marketplace add lyksingh-spec/dharmikvibes-mcp
 /plugin install dharmikvibes-wellness --marketplace lyksingh-spec/dharmikvibes-mcp
 ```
 
-On claude.ai and in Cowork, add it from the directory once it is listed.
+## Try it
 
-## What is in this plugin
+- Suggest a 7 day retreat in Rishikesh with yoga and Ganga aarti. What does it cost?
+- What is included in the Kovalam Ayurveda Retreat?
+- Plan a calm temple trip to Ayodhya for my parents.
+- Which retreats can I book on the website?
 
-- A connector, `dharmikvibes-wellness`, that points at the public, read-only DharmikVibes Wellness MCP server at https://wellness.dharmikvibes.com/mcp. On claude.ai and in Cowork, add it from the plugin's Connectors tab. No sign-in is needed.
-- Skills that tell Claude when to use the connector and how to answer:
+## Tools (all read-only)
 
-- `plan-wellness-journey`
-- `wellness-events-and-reading`
-- `wellness-whats-included`
-
-The connector's tools are all read-only (`readOnlyHint` true, `destructiveHint` false):
-
-| Tool | What it returns |
+| Tool | What it does |
 |---|---|
-| `search` | Search offerings and pages |
-| `fetch` | One wellness page, such as what is included or care for seniors |
-| `list_offerings` | Journeys, retreats, experiences and sessions |
-| `get_offering` | Day-by-day plan, inclusions, exclusions and published price label |
-| `contact_and_booking` | The wellness desk contact details |
-| `list_blog_posts` | Recent wellness reading |
+| `search` | Searches trips, help pages and articles |
+| `fetch` | Full text of one page, with its link |
+| `list_trips` | Every trip with place, length, published price and how it is booked |
+| `get_trip_details` | One trip: itinerary, inclusions, exclusions and booking |
+| `booking_contact` | WhatsApp number, email and enquiry page |
+| `list_travel_articles` | Recent articles from the DharmikVibes blog |
 
-## What it does not do
+## Good to know
 
-The plugin is read-only. It does not book, hold a place, take payment, send an enquiry or see any personal data, and gives no medical advice. To plan dates or book, it points you to the DharmikVibes wellness desk on WhatsApp (+91 92203 52244) or spiritualwellness@dharmikvibes.com.
+- Prices are in INR and shown as published: from-prices, indicative prices and prices on enquiry.
+- The connector cannot book or take payment. Some trips can be booked on their own website page; the rest are arranged on WhatsApp or email.
+- It gives no medical advice. Ayurveda and wellness programmes do not replace medical care. Please do not type health details into a search.
 
-## Data
+## If something goes wrong
 
-The plugin runs no code on your computer and has no hooks or scripts. When a skill uses the connector, Claude sends your search words, an offering type, or the id of an offering, page or blog post to wellness.dharmikvibes.com, which DharmikVibes operates, and shows you what comes back. The server needs no account, asks for no personal data and returns only public content. Requests are logged for security and reliability as described in the privacy policy. Nothing is sent anywhere else.
+- "Not found in this app": search again and use an id from the results.
+- "The retreats catalogue could not be read just now": try again in a minute.
+- Still stuck, or a security concern: hi@dharmikvibes.com.
 
-- Privacy policy: https://dharmikvibes.com/privacy-policy
-- Terms: https://dharmikvibes.com/terms-conditions
-- Support: https://wellness.dharmikvibes.com/about
-
-## Publisher
-
-DIVVIB LIFESTYLE PRIVATE LIMITED (DharmikVibes), Plot No 4, 2nd Floor, Minarch Tower, Sector 44, Gurugram 122003, Haryana, India. Contact: hi@dharmikvibes.com.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
+Privacy: https://wellness.dharmikvibes.com/mcp/full/privacy · Terms: https://dharmikvibes.com/terms-conditions · Run by DIVVIB LIFESTYLE PRIVATE LIMITED (DharmikVibes), Gurugram, India.
