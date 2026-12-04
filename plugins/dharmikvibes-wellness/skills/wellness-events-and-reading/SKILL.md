@@ -9,9 +9,9 @@ Use this for "any wellness events coming up?", "breathwork evening in Lucknow", 
 
 ## Steps
 
-1. For events, call `list_offerings` with `type` "experience", then `get_offering` for the one that fits (date, time, venue, what happens, how to reserve).
-2. For reading, call `list_blog_posts`; use `fetch` with a blog id for its card.
-3. Answer only from what the tools return. Event dates and times are as published; reservation happens on WhatsApp or email, not on the website.
+1. For events, call `list_trips` with `type` "experience", then `get_trip_details` for the one that fits (date, time, venue, what happens, how to reserve).
+2. For reading, call `list_travel_articles`; use `fetch` with a blog id for its card.
+3. Answer only from what the tools return. Event dates and times are as published; say how to reserve exactly as the tool returns it.
 
 ## Answer format
 

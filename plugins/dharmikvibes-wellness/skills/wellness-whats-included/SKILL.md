@@ -9,9 +9,9 @@ Use this for questions like "is food included?", "is it suitable for my 70-year-
 
 ## Steps
 
-1. For inclusions and exclusions, `fetch` id "included". For a specific offering, call `get_offering` with its id (from `search` or `list_offerings`).
+1. For inclusions and exclusions, `fetch` id "included". For a specific offering, call `get_trip_details` with its id (from `search` or `list_trips`).
 2. For seniors, NRIs, foreign guests or families, `fetch` id "care".
-3. For booking and payment, call `contact_and_booking`.
+3. For booking and payment, call `booking_contact`.
 4. Answer only from what the tools return.
 
 ## Answer format
