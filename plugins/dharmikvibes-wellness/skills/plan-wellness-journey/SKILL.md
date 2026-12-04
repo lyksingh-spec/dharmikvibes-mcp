@@ -10,10 +10,10 @@ Use this when the user wants a spiritual wellness trip in India, for example "a 
 ## Steps
 
 1. Note what the user gave: place, number of days, who is coming (solo, couple, seniors, family, NRI or foreign guest, a group or company), focus (yoga, meditation, Ayurveda, detox, darshan) and budget. Ask one short question only if you cannot narrow it at all.
-2. Call `list_offerings` (add `type` "journey", "retreat", "experience" or "session" when clear). For a free-text need, also call `search`.
-3. Pick the best one to three offerings. Call `get_offering` with each `id` for the day-by-day plan, inclusions and exclusions.
+2. Call `list_trips` (add `type` "journey", "retreat", "experience" or "session" when clear). For a free-text need, also call `search`.
+3. Pick the best one to three offerings. Call `get_trip_details` with each `id` for the day-by-day plan, inclusions and exclusions.
 4. For seniors, NRIs, foreign guests or families, `fetch` id "care"; for what every journey includes, `fetch` id "included".
-5. Answer in the format below and end with how to book (`contact_and_booking`).
+5. Answer in the format below and end with how to book (`booking_contact`).
 
 ## Answer format
 
