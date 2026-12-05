@@ -6,7 +6,7 @@ Public, read-only Model Context Protocol servers from DharmikVibes (DIVVIB LIFES
 |---|---|---|
 | DharmikStudio | `https://studio.dharmikvibes.com/mcp` | Hindu devotional audio series, katha, aartis and mantras with meaning, Gita lessons, temple stories, festival and vrat guides, in Hindi and English. OpenAPI: https://studio.dharmikvibes.com/ai/openapi.json |
 | DivineAI | `https://divineai-mcp.dharmikvibes.com/divineai` (Claude: `https://divineai-mcp.dharmikvibes.com/claude/divineai`) | Panchang for 50+ cities (sunrise, tithi, nakshatra, yoga, karana), festival dates checked against official and temple sources, vrat days. No prices. |
-| DharmikVibes Wellness | `https://wellness.dharmikvibes.com/mcp` | Spiritual wellness journeys, retreats, experiences and group sessions across India, with day-by-day plans and published price labels. OpenAPI: https://wellness.dharmikvibes.com/ai/openapi.json |
+| DharmikVibes Wellness | `https://wellness.dharmikvibes.com/mcp/full` (Claude and other clients; `/mcp` is the travel-only door used by ChatGPT) | Spiritual wellness journeys, retreats, yatras, experiences and group sessions across India, with day-by-day plans, published price labels and, for trips with a firm price, a link that opens the booking form. OpenAPI: https://wellness.dharmikvibes.com/ai/openapi.json |
 
 Official MCP Registry: `com.dharmikvibes/studio`, `com.dharmikvibes/divineai`, `com.dharmikvibes/wellness`.
 
@@ -28,6 +28,10 @@ Three Claude plugins live in `plugins/`, each a connector to the server above pl
 /plugin marketplace add lyksingh-spec/dharmikvibes-mcp
 /plugin install dharmikstudio --marketplace lyksingh-spec/dharmikvibes-mcp
 ```
+
+## Versions (5 Dec 2026)
+
+Plugins: `dharmikstudio` 1.0.0, `divineai` 1.0.0, `dharmikvibes-wellness` 1.1.0 (published in the Claude directory as `dharmikvibes-wellness`, 4 Dec 2026). The servers themselves are released from their own repos (wellness: `dv-mcp-apps` `workers/wellness-mcp`); this repo holds listings and plugins only and deploys nothing.
 
 ## Contact
 hi@dharmikvibes.com (all servers; Wellness bookings: spiritualwellness@dharmikvibes.com)
