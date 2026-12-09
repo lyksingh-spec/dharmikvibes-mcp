@@ -1,5 +1,7 @@
 # DharmikVibes MCP servers
 
+> Docs: [Architecture](docs/ARCHITECTURE.md) · [Tech and stack](docs/TECH.md) (updated 9 Dec 2026).
+
 Public, read-only Model Context Protocol servers from DharmikVibes (DIVVIB LIFESTYLE PRIVATE LIMITED, Gurugram, India). No sign-in, no personal data, no payments. Streamable HTTP.
 
 | Server | URL | What it answers |
