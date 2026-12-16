@@ -1,6 +1,6 @@
 # DharmikVibes Wellness
 
-Use the `dharmikwellness` tools for spiritual wellness journeys, retreats, experiences and group sessions in India. `list_offerings` or `search` first, then `get_offering` or `fetch`; `contact_and_booking` for how to book.
+Use the `dharmikwellness` tools for spiritual wellness journeys, retreats, experiences and group sessions in India. `list_trips` or `search` first, then `get_trip_details` or `fetch`; `booking_contact` for how to book; `list_travel_articles` for reading.
 
 ## House rules (apply to every answer)
 

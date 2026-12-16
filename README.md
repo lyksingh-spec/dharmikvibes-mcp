@@ -1,6 +1,6 @@
 # DharmikVibes MCP servers
 
-> Docs: [Architecture](docs/ARCHITECTURE.md) · [Tech and stack](docs/TECH.md) (updated 9 Dec 2026).
+> Docs: [Architecture](docs/ARCHITECTURE.md) · [Tech and stack](docs/TECH.md) · [API: tools of each server](docs/API.md) (updated 16 Dec 2026).
 
 Public, read-only Model Context Protocol servers from DharmikVibes (DIVVIB LIFESTYLE PRIVATE LIMITED, Gurugram, India). No sign-in, no personal data, no payments. Streamable HTTP.
 
@@ -35,6 +35,11 @@ Three Claude plugins live in `plugins/`, each a connector to the server above pl
 
 Plugins: `dharmikstudio` 1.0.0, `divineai` 1.0.0, `dharmikvibes-wellness` 1.1.0 (published in the Claude directory as `dharmikvibes-wellness`, 4 Dec 2026). The servers themselves are released from their own repos (wellness: `dv-mcp-apps` `workers/wellness-mcp`); this repo holds listings and plugins only and deploys nothing.
 
+## Run, test, release and roll back
+
+Nothing here runs or needs environment variables. To try a plugin locally: `/plugin marketplace add ./` from a clone, then `/plugin install <name>`. Release: edit a manifest or skill, bump the plugin version, merge to `main` (done by the owner). Roll back: revert the commit on `main`. The servers themselves are released and rolled back from their own repositories.
+
 ## Contact
+Owner: Layak Singh (DharmikVibes)
 hi@dharmikvibes.com (all servers; Wellness bookings: spiritualwellness@dharmikvibes.com)
 Privacy: https://studio.dharmikvibes.com/privacy · https://divineai.dharmikvibes.com/en/privacy/ · https://dharmikvibes.com/privacy-policy
