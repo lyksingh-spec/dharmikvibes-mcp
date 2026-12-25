@@ -1,0 +1,6 @@
+# sweep 2026-12-25
+.DS_Store
+.env
+!.env.example
+.claude/
+*.log
